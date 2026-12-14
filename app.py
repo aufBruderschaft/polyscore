@@ -67,6 +67,9 @@ def build_dashboard(seg):
     data['top'] = query(top_markets).to_dict(orient='records')
     data['groups'] = query('SELECT * FROM groups').to_dict(orient='records')
     return data
+def updated():
+    last = query('SELECT MAX(closed) AS last FROM markets').iloc[0]['last']
+    return pd.to_datetime(last).strftime('%B %Y').lower()
 def market_stats():
     return query('SELECT COUNT(*) AS markets, COUNT(DISTINCT event_id) AS events, SUM(istge) AS tge FROM markets').iloc[0]
 def methodology_data(name):
@@ -82,11 +85,11 @@ def methodology_data(name):
 
 @app.route('/')
 def index():
-    return render_template('index.html', data=build_dashboard('all'))
+    return render_template('index.html', data=build_dashboard('all'), updated=updated())
 
 @app.route('/tge')
 def tge():
-    return render_template('index.html', data=build_dashboard('TGE'))
+    return render_template('index.html', data=build_dashboard('TGE'), updated=updated())
 
 @app.route('/info')
 def info():
