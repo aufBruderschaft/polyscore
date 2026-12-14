@@ -4,7 +4,7 @@
 
 #### Description:
 
-Is Polymarket actually right? I pulled every big crypto market that ever closed on Polymarket and checked 
+Is Polymarket actually right?
 
 **Dashboard:** [bruderschaft.eu.pythonanywhere.com](https://bruderschaft.eu.pythonanywhere.com)
 
