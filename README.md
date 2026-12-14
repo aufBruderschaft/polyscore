@@ -8,6 +8,8 @@ Is Polymarket actually right?
 
 **Dashboard:** [bruderschaft.eu.pythonanywhere.com](https://bruderschaft.eu.pythonanywhere.com)
 
+Figures below are a snapshot as of 2026-11-20 (1,228 markets).
+
 ## TLDR;
 
 - 📉 **A month out, the crowd overpays for YES.** Crypto markets traded at **20.0%** on average 30 days before close, but only **13.8%** resolved YES
